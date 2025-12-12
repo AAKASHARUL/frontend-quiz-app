@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Kalam:wght@400;700&family=DM+Serif+Display:ital@0;1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply font-sans text-text-muted m-0;
+  background: linear-gradient(135deg, #78D5E8 0%, #4EC5E0 50%, #B0E8F5 100%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
