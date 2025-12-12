@@ -1,5 +1,4 @@
 import { type PropsWithChildren } from 'react'
-import clsx from 'clsx'
 
 type QuestionCardProps = PropsWithChildren<{
   index: number
